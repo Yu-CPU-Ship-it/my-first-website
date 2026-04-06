@@ -1,2 +1,2 @@
-# my-first-website
+# website
 html&amp;cssの勉強
